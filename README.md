@@ -1,0 +1,2 @@
+# Anilist-DB-Project
+
