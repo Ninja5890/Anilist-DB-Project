@@ -1,0 +1,4 @@
+python-dotenv
+polars
+requests
+tqdm
