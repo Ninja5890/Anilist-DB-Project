@@ -1,5 +1,5 @@
 # Anilist-DB-Project
-This project was mainly a practice exercise in grabbing unstructured data and reformatting it into a schema that is much more friendly to building out analytics. There may be additional functionality added in the future but they will not likely be frequent.
+This project was mainly a practice exercise in grabbing unstructured data and reformatting it into a schema that is much more friendly to building out analytics. There may be additional functionality added in the future but updates will not likely be frequent.
 
 DatasetBuilder.py allows you to query the Anilist GraphQL API based on the start and end year that you feed into it and pull that data into one consolidated file. SchemaBuilder.py takes that data, restructures it, and distributes it into a series of parquet files based on the data model outlined in docs/Schema.png
 
