@@ -1,5 +1,7 @@
 # Anilist-DB-Project
-This goal was mainly a practice exercise in grabbing unstructured data and reformatting it into a schema that is much more friendly to analytics. This tool allows you to query the Anilist GraphQL API based on the start and end year that you feed into it. The tool then splits that data into a series of parquet files based on the data model outlined in docs/Schema.png
+This project was mainly a practice exercise in grabbing unstructured data and reformatting it into a schema that is much more friendly to building out analytics. There may be additional functionality added in the future but they will not likely be frequent.
+
+DatasetBuilder.py allows you to query the Anilist GraphQL API based on the start and end year that you feed into it and pull that data into one consolidated file. SchemaBuilder.py takes that data, restructures it, and distributes it into a series of parquet files based on the data model outlined in docs/Schema.png
 
 ## Data Info
 The parquet files that make up the data model are in `data/datamodel`. The source data is stored in `data/source/anime_full.parquet`. The data in these files were queried on 11/23/2026, the year filters were 1980-2026
