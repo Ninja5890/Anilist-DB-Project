@@ -55,7 +55,7 @@ def build_anime_metrics(base_df):
         .unnest("scoreDistribution") # scoreDistribution contains score and amount fields, this flattens them into columns
     )
 
-    #records with a NULL score serve no purpose in this dataset and are thus removed
+    #records with a NULL score serve no purpose in this dataset and can cause data errors, so they are removed
     score_df = score_df.filter(
         polars.col("score").is_not_null()
     )

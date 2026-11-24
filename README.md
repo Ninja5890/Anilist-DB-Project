@@ -30,3 +30,6 @@ The parquet files that make up the data model are in `data/datamodel`. The sourc
 7. Build Schema
         
         python .\scripts\SchemaBuilder.py
+
+## Additional Info
+I have tried to ensure that there is thorough exception handling throughout, running these scripts will create corresponding log files in docs/logs that can be reviewed (subsequent executions of the scripts will append to these files with a clear divider).
