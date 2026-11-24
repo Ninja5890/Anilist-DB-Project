@@ -23,7 +23,7 @@ The parquet files that make up the data model are in `data/datamodel`. The sourc
 
 5. Create `.env` file and copy contents of `.env.example` to it
 
-6. Build Source Dataset (<span style="color:yellow">IMPORTANT:</span> Anilist API uses Rate Limiting, this script can take upwards of 20 minutes depending on the year range due to this)
+6. Build Source Dataset (<span style="color:yellow">IMPORTANT:</span> Anilist API uses Rate Limiting, this script can take upwards of 20 minutes depending on the year range due to this, should you attempt to query the API either through another script or through their website while this is running, the rate limit will be triggered and cause parts of the script to fail)
         
         python .\scripts\DatasetBuilder.py
 
